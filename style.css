@@ -1,0 +1,61 @@
+/* Google Fonts - Poppins */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+/* ------------- CSS VARIABLES ------------- */
+:root {
+  /* Colors */
+  --light-green: #606c38;
+  --dark-green: #283618;
+  --bg-color: #dda15e;
+  --light-color: #fefae0;
+  --white-color: #fff;
+  --text-color: #333;
+
+  /* Font */
+  --body-font: "Poppins", sans-serif;
+  --biggest-font-size: 2rem;
+  --big-font-size: 1.5rem;
+  --normal-font-size: 0.94rem;
+  --small-font-size: 0.8rem;
+
+  /* Font weight */
+  --font-regular: 400;
+  --font-semi-bold: 600;
+  --font-bold: 700;
+}
+
+/* Responsivness */
+@media screen and(min-width: 1150px) {
+  :root {
+    --biggest-font-size: 2rem;
+    --big-font-size: 2.5rem;
+    --normal-font-size: 1rem;
+    --small-font-size: 0.875rem;
+  }
+}
+
+/* ------------- BASE ------------- */
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  box-sizing: border-box;
+  font-family: var(--body-font);
+  text-transform: none;
+  text-decoration: none;
+  transition: all 0.2s linear;
+  outline: none;
+  border: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* ------------- REUSABLE CLASSES ------------- */
+.container {
+  max-width: 1100px;
+  margin-inline: 1.5rem;
+}
